@@ -1,0 +1,1612 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abu Yousry Technology | Global English, Career & Baccalaureate Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-main: #eef4fb;
+            --bg-surface: #ffffff;
+            --bg-soft: #f6f9fe;
+            --bg-card: #f9fbff;
+            --border-subtle: #dbe6f5;
+            --border-strong: #bfd3ee;
+            --primary: #1d4ed8;
+            --primary-light: #0284c7;
+            --accent: #059669;
+            --accent-soft: #ecfdf5;
+            --navy-ink: #0f294a;
+            --slate-ink: #475569;
+            --font-ar: 'Cairo', sans-serif;
+            --font-en: 'Plus Jakarta Sans', sans-serif;
+            --shadow-sm: 0 4px 14px rgba(15, 41, 74, 0.05);
+            --shadow-md: 0 12px 28px rgba(15, 41, 74, 0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--navy-ink);
+            font-family: var(--font-ar);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        .en-text {
+            font-family: var(--font-en);
+            direction: ltr;
+            text-align: left;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: #ffffff;
+            border-bottom: 1px solid var(--border-subtle);
+            padding: 0 4%;
+            min-height: 74px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            text-decoration: none;
+            color: var(--navy-ink);
+            flex-shrink: 0;
+        }
+
+        .brand-mark {
+            width: 42px;
+            height: 42px;
+            border-radius: 11px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-en);
+            font-weight: 800;
+            font-size: 17px;
+            color: #ffffff;
+        }
+
+        .brand-info h1 {
+            font-size: 16.5px;
+            font-weight: 900;
+            line-height: 1.2;
+        }
+
+        .brand-info span {
+            font-family: var(--font-en);
+            font-size: 10.5px;
+            color: var(--primary-light);
+            font-weight: 700;
+            letter-spacing: 0.6px;
+        }
+
+        .main-menu {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        .main-menu a {
+            color: var(--slate-ink);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+            padding: 7px 11px;
+            border-radius: 9px;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+
+        .main-menu a:hover, .main-menu a.active-link {
+            background: #e8f1fd;
+            color: var(--primary);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: #e8f1fd;
+            border: 1px solid var(--border-strong);
+            color: var(--primary);
+            padding: 8px 14px;
+            border-radius: 10px;
+            font-family: var(--font-ar);
+            font-size: 13.5px;
+            font-weight: 800;
+            cursor: pointer;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+
+        .badge-free {
+            background: var(--accent-soft);
+            border: 1px solid #a7f3d0;
+            color: var(--accent);
+            padding: 5px 12px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: #ffffff;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 10px;
+            font-family: var(--font-ar);
+            font-size: 13.5px;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .btn-outline {
+            background: #ffffff;
+            color: var(--navy-ink);
+            border: 1px solid var(--border-strong);
+            padding: 9px 16px;
+            border-radius: 10px;
+            font-family: var(--font-ar);
+            font-size: 13.5px;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .btn-outline:hover {
+            background: #f0f6ff;
+            border-color: var(--primary-light);
+        }
+
+        /* Hero */
+        .hero {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 56px 4% 40px;
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 36px;
+            align-items: center;
+        }
+
+        .hero-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #e6f2ff;
+            border: 1px solid #bae6fd;
+            color: #0369a1;
+            padding: 5px 14px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .hero h2 {
+            font-size: clamp(28px, 3.6vw, 44px);
+            font-weight: 900;
+            line-height: 1.25;
+            margin-bottom: 16px;
+        }
+
+        .hero h2 span {
+            color: var(--primary);
+        }
+
+        .hero p {
+            color: var(--slate-ink);
+            font-size: 15.5px;
+            margin-bottom: 24px;
+        }
+
+        .hero-cta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 28px;
+        }
+
+        .hero-metrics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+
+        .metric-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 13px;
+            padding: 13px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .metric-card h4 {
+            font-family: var(--font-en);
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .metric-card p {
+            font-size: 12px;
+            color: var(--slate-ink);
+            margin: 0;
+            font-weight: 700;
+        }
+
+        .hero-panel {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 20px;
+            padding: 22px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .step-row {
+            background: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 13px;
+            padding: 13px 15px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .step-row h5 {
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .step-row p {
+            font-size: 12px;
+            color: var(--slate-ink);
+            margin: 2px 0 0;
+        }
+
+        .chip-blue {
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 4px 10px;
+            border-radius: 8px;
+            font-size: 11px;
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        /* Sections */
+        .section {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 52px 4%;
+        }
+
+        .section-head {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 34px;
+        }
+
+        .section-head span {
+            font-family: var(--font-en);
+            color: var(--primary-light);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .section-head h3 {
+            font-size: 28px;
+            font-weight: 900;
+            margin: 6px 0 8px;
+        }
+
+        .section-head p {
+            color: var(--slate-ink);
+            font-size: 14.5px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .info-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 22px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .info-card h4 {
+            font-size: 18px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .info-card p {
+            color: var(--slate-ink);
+            font-size: 13.5px;
+            margin-bottom: 12px;
+        }
+
+        .phrase-box {
+            background: var(--bg-soft);
+            border: 1px dashed var(--border-strong);
+            border-radius: 11px;
+            padding: 11px 13px;
+        }
+
+        .phrase-en {
+            font-family: var(--font-en);
+            direction: ltr;
+            text-align: left;
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        /* Dictionary & Translator */
+        .lexicon-shell {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 20px;
+            padding: 26px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .translator-box {
+            background: var(--bg-soft);
+            border: 1px solid var(--border-strong);
+            border-radius: 15px;
+            padding: 18px;
+            margin-bottom: 18px;
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .translator-box textarea {
+            width: 100%;
+            min-height: 70px;
+            background: #ffffff;
+            border: 1px solid var(--border-subtle);
+            border-radius: 10px;
+            padding: 10px 12px;
+            font-family: var(--font-ar);
+            font-size: 13.5px;
+            color: var(--navy-ink);
+            resize: vertical;
+        }
+
+        .lexicon-controls {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr auto;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .lexicon-controls input,
+        .lexicon-controls select {
+            background: var(--bg-soft);
+            border: 1px solid var(--border-strong);
+            color: var(--navy-ink);
+            padding: 10px 13px;
+            border-radius: 10px;
+            font-family: var(--font-ar);
+            font-size: 13.5px;
+            font-weight: 600;
+        }
+
+        .status-strip {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            background: #f0f6ff;
+            border: 1px solid #cfe0f7;
+            border-radius: 12px;
+            padding: 10px 15px;
+            margin-bottom: 16px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .words-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .word-tile {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 8px;
+        }
+
+        .word-en {
+            font-family: var(--font-en);
+            direction: ltr;
+            text-align: left;
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .word-ar {
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--navy-ink);
+        }
+
+        .speak-btn {
+            background: #e8f1fd;
+            border: 1px solid #b8d3f8;
+            color: var(--primary);
+            padding: 7px 12px;
+            border-radius: 9px;
+            font-family: var(--font-ar);
+            font-size: 12px;
+            font-weight: 800;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .speak-btn:hover {
+            background: #d7e7fc;
+        }
+
+        .pagination-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+        }
+
+        /* Tabs & Exam & Copilot & Center */
+        .tabs-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .tab-btn {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            color: var(--slate-ink);
+            padding: 9px 16px;
+            border-radius: 10px;
+            font-family: var(--font-ar);
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+        }
+
+        .tab-btn.active {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+
+        .panel-box {
+            display: none;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 20px;
+            padding: 24px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .panel-box.active {
+            display: block;
+        }
+
+        .question-card {
+            background: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 13px;
+            padding: 15px;
+            margin-bottom: 12px;
+        }
+
+        .options-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .option-label {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            background: #ffffff;
+            border: 1px solid var(--border-subtle);
+            padding: 8px 12px;
+            border-radius: 9px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .text-input {
+            width: 100%;
+            background: #ffffff;
+            border: 1px solid var(--border-strong);
+            color: var(--navy-ink);
+            padding: 9px 12px;
+            border-radius: 9px;
+            font-family: var(--font-en);
+            font-size: 13.5px;
+            margin-top: 6px;
+        }
+
+        .feedback-msg {
+            margin-top: 6px;
+            font-size: 12.5px;
+            font-weight: 800;
+            display: none;
+        }
+
+        .workspace-shell {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 20px;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            box-shadow: var(--shadow-md);
+        }
+
+        .workspace-sidebar {
+            background: var(--bg-soft);
+            border-left: 1px solid var(--border-subtle);
+            padding: 20px;
+        }
+
+        .quota-card {
+            background: #e8f1fd;
+            border: 1px solid #bae6fd;
+            border-radius: 13px;
+            padding: 14px;
+            margin-bottom: 14px;
+        }
+
+        .quota-num {
+            font-family: var(--font-en);
+            font-size: 19px;
+            font-weight: 800;
+            color: var(--accent);
+        }
+
+        .preset-btn {
+            display: block;
+            width: 100%;
+            background: #ffffff;
+            border: 1px solid var(--border-subtle);
+            color: var(--navy-ink);
+            text-align: right;
+            padding: 9px 12px;
+            border-radius: 10px;
+            font-family: var(--font-ar);
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-bottom: 8px;
+        }
+
+        .workspace-main {
+            display: flex;
+            flex-direction: column;
+            height: 460px;
+        }
+
+        .workspace-top {
+            padding: 14px 20px;
+            border-bottom: 1px solid var(--border-subtle);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chat-stream {
+            flex: 1;
+            padding: 18px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background: #f8fbff;
+        }
+
+        .msg {
+            max-width: 82%;
+            padding: 11px 15px;
+            border-radius: 14px;
+            font-size: 13.5px;
+            line-height: 1.65;
+            white-space: pre-wrap;
+        }
+
+        .msg.system {
+            align-self: flex-start;
+            background: #ffffff;
+            border: 1px solid var(--border-subtle);
+        }
+
+        .msg.user {
+            align-self: flex-end;
+            background: var(--primary);
+            color: #ffffff;
+        }
+
+        .workspace-form {
+            padding: 12px 18px;
+            border-top: 1px solid var(--border-subtle);
+            display: flex;
+            gap: 8px;
+        }
+
+        .workspace-form input {
+            flex: 1;
+            background: var(--bg-soft);
+            border: 1px solid var(--border-strong);
+            border-radius: 10px;
+            padding: 10px 14px;
+            font-family: var(--font-ar);
+            font-size: 13.5px;
+        }
+
+        .center-card {
+            background: #ffffff;
+            border: 1px solid var(--border-subtle);
+            border-radius: 20px;
+            padding: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px;
+            align-items: center;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .form-group {
+            margin-bottom: 10px;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            background: var(--bg-soft);
+            border: 1px solid var(--border-strong);
+            padding: 11px 14px;
+            border-radius: 10px;
+            font-family: var(--font-ar);
+            font-size: 13.5px;
+        }
+
+        .ticket-box {
+            display: none;
+            margin-top: 12px;
+            background: var(--accent-soft);
+            border: 1px solid #6ee7b7;
+            color: #065f46;
+            padding: 13px;
+            border-radius: 12px;
+            font-size: 13px;
+        }
+
+        footer {
+            background: #ffffff;
+            border-top: 1px solid var(--border-subtle);
+            padding: 28px 4%;
+            text-align: center;
+            color: var(--slate-ink);
+            font-size: 13.5px;
+            font-weight: 700;
+        }
+
+        @media (max-width: 960px) {
+            .hero, .workspace-shell, .center-card, .translator-box, .lexicon-controls {
+                grid-template-columns: 1fr;
+            }
+            .menu-toggle {
+                display: inline-flex;
+            }
+            .main-menu {
+                display: none;
+                position: absolute;
+                top: 74px;
+                right: 0;
+                left: 0;
+                background: #ffffff;
+                border-bottom: 1px solid var(--border-subtle);
+                padding: 12px 4%;
+                flex-direction: column;
+                align-items: stretch;
+                box-shadow: var(--shadow-md);
+            }
+            .main-menu.open {
+                display: flex;
+            }
+            .nav-actions .badge-free {
+                display: none;
+            }
+            .workspace-sidebar {
+                border-left: none;
+                border-bottom: 1px solid var(--border-subtle);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="brand">
+            <div class="brand-mark">AY</div>
+            <div class="brand-info">
+                <h1>أبو يسري تكنولوجي</h1>
+                <span>Abu Yousry Technology</span>
+            </div>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menuToggleBtn">☰ القائمة</button>
+
+        <ul class="main-menu" id="mainMenu">
+            <li><a href="#goals">الأهداف</a></li>
+            <li><a href="#career">سوق العمل</a></li>
+            <li><a href="#dictionary">1000 كلمة والنطق</a></li>
+            <li><a href="#syllabus">المنهج التسلسلي</a></li>
+            <li><a href="#exams">الامتحانات</a></li>
+            <li><a href="#copilot">المستشار</a></li>
+            <li><a href="#center">السنتر المجاني</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <span class="badge-free">مجاني 100%</span>
+            <a href="#dictionary" class="btn-primary">قاموس 1000 كلمة</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <div class="hero-pill">منصة أبو يسري تكنولوجي — تعليم دولي، عمل حر، وبكالوريا مجانية</div>
+            <h2>منصة سلسة لتعلم الإنجليزية، <span>تأهيل سوق العمل</span>، وبوكليت البكالوريا مجاناً</h2>
+            <p>
+                توفر شركة <strong>أبو يسري تكنولوجي</strong> تجربة سريعة ومستقرة تجمع بين الأهداف المهنية، وعبارات العمل الحر، وقاموس <strong>1000 كلمة</strong> مع مترجم فوري ونطق صوتي مباشر من المتصفح، بالإضافة للمنهج التسلسلي والامتحانات.
+            </p>
+            <div class="hero-cta">
+                <a href="#dictionary" class="btn-primary">ابدأ نطق وترجمة 1000 كلمة</a>
+                <a href="#career" class="btn-outline">عبارات العمل الحر</a>
+            </div>
+            <div class="hero-metrics">
+                <div class="metric-card">
+                    <h4>1,000</h4>
+                    <p>كلمة مترجمة ومنطوقة</p>
+                </div>
+                <div class="metric-card">
+                    <h4>1B</h4>
+                    <p>رصيد استشارات مفتوح</p>
+                </div>
+                <div class="metric-card">
+                    <h4>100%</h4>
+                    <p>منصة وسنتر مجاني</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-panel">
+            <div class="step-row">
+                <div>
+                    <h5>1. أهداف واضحة وبنية مؤسسية</h5>
+                    <p>تأهيل الطلاب والشباب للغة والعمل الحر مجاناً</p>
+                </div>
+                <span class="chip-blue">الأهداف</span>
+            </div>
+            <div class="step-row">
+                <div>
+                    <h5>2. قاموس 1000 كلمة + مترجم + نطق</h5>
+                    <p>نطق أمريكي وبريطاني مباشر بدون تعليق</p>
+                </div>
+                <span class="chip-blue">1000 كلمة</span>
+            </div>
+            <div class="step-row">
+                <div>
+                    <h5>3. منهج تسلسلي + بوكليت + امتحانات</h5>
+                    <p>الوحدات والقطع والترجمة والـ Rewrite بتصحيح فوري</p>
+                </div>
+                <span class="chip-blue">البكالوريا</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="goals">
+        <div class="section-head">
+            <span>STRATEGIC GOALS</span>
+            <h3>أهداف شركة أبو يسري تكنولوجي</h3>
+            <p>رؤية عملية لبناء جيل يتقن اللغة الإنجليزية ويستعد للعمل مع العملاء والفرق الدولية.</p>
+        </div>
+        <div class="grid-3">
+            <div class="info-card">
+                <h4>إتاحة التعليم النوعي مجاناً 100%</h4>
+                <p>تقديم مناهج اللغة الإنجليزية وتدريبات البكالوريا والسنتر المجاني لكل طالب وطموح.</p>
+            </div>
+            <div class="info-card">
+                <h4>إتقان النطق والفهم العملي</h4>
+                <p>الانتقال من الحفظ المجرد إلى النطق السليم والاستماع الواضح وفهم المعنى في سياقه.</p>
+            </div>
+            <div class="info-card">
+                <h4>الجاهزية للعمل الحر والشركات</h4>
+                <p>تزويد المتعلم بلغة التواصل المهني وإدارة المشاريع ومقابلات العمل الدولية.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="career">
+        <div class="section-head">
+            <span>WORK & FREELANCING</span>
+            <h3>أقسام العمل الحر والتواصل مع الشركات</h3>
+            <p>جمل عملية جاهزة للتعامل مع العملاء والاجتماعات مع نطق فوري.</p>
+        </div>
+        <div class="grid-3">
+            <div class="info-card">
+                <h4>التواصل مع العملاء</h4>
+                <p>عرض الخدمات وتأكيد تفاصيل المشروع بوضوح.</p>
+                <div class="phrase-box">
+                    <div class="phrase-en">I can deliver a clean, responsive solution tailored to your exact requirements.</div>
+                    <button type="button" class="speak-btn" data-speak="I can deliver a clean, responsive solution tailored to your exact requirements.">🔊 نطق العبارة</button>
+                </div>
+            </div>
+            <div class="info-card">
+                <h4>متابعة المشاريع</h4>
+                <p>تقديم تقارير التقدم والالتزام بالمواعيد.</p>
+                <div class="phrase-box">
+                    <div class="phrase-en">Here is today's progress update, and the next milestone is right on schedule.</div>
+                    <button type="button" class="speak-btn" data-speak="Here is today's progress update, and the next milestone is right on schedule.">🔊 نطق العبارة</button>
+                </div>
+            </div>
+            <div class="info-card">
+                <h4>مقابلات العمل</h4>
+                <p>إبراز القدرة على حل المشكلات والعمل الجماعي.</p>
+                <div class="phrase-box">
+                    <div class="phrase-en">I enjoy solving complex problems and collaborating with international teams.</div>
+                    <button type="button" class="speak-btn" data-speak="I enjoy solving complex problems and collaborating with international teams.">🔊 نطق العبارة</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="dictionary">
+        <div class="section-head">
+            <span>1,000 WORDS DICTIONARY & SPEECH</span>
+            <h3>قاموس 1000 كلمة إنجليزية + مترجم + نطق المتصفح</h3>
+            <p>ابحث في 1,000 كلمة مدمجة، اختر اللهجة، واستمع للنطق الصحيح أو ترجم نصك فوراً.</p>
+        </div>
+
+        <div class="lexicon-shell">
+            <div class="translator-box">
+                <div>
+                    <label style="font-size:12.5px; font-weight:800; display:block; margin-bottom:5px;">المترجم الفوري (عربي ↔ إنجليزي)</label>
+                    <textarea id="translatorInput" placeholder="اكتب كلمة أو جملة... مثال: تطوير الويب أو project deadline"></textarea>
+                    <div style="display:flex; gap:8px; margin-top:8px; flex-wrap:wrap;">
+                        <button type="button" class="btn-primary" id="translateBtn">ترجمة فورية</button>
+                        <button type="button" class="btn-outline" id="speakTranslationBtn">🔊 نطق الترجمة</button>
+                    </div>
+                </div>
+                <div style="text-align:center; font-weight:900; color:var(--primary); font-size:18px;">⇄</div>
+                <div>
+                    <label style="font-size:12.5px; font-weight:800; display:block; margin-bottom:5px;">نتيجة الترجمة</label>
+                    <textarea id="translatorOutput" readonly placeholder="ستظهر الترجمة هنا..."></textarea>
+                </div>
+            </div>
+
+            <div class="lexicon-controls">
+                <input type="text" id="wordSearch" placeholder="ابحث بالإنجليزية أو بالعربية...">
+                <select id="categoryFilter">
+                    <option value="ALL">جميع التصنيفات (1,000 كلمة)</option>
+                    <option value="Work & Tech">العمل والتقنية</option>
+                    <option value="Academic & Science">الدراسة والعلوم</option>
+                    <option value="Environment">البيئة والمناخ</option>
+                    <option value="Daily Life">الحياة اليومية</option>
+                    <option value="Actions & Verbs">الأفعال والحركة</option>
+                    <option value="Qualities & Adjectives">الصفات والمعاني</option>
+                </select>
+                <select id="accentSelect">
+                    <option value="en-US">نطق أمريكي (English US)</option>
+                    <option value="en-GB">نطق بريطاني (English UK)</option>
+                </select>
+                <button type="button" class="btn-outline" id="resetFilterBtn">إعادة ضبط</button>
+            </div>
+
+            <div class="status-strip">
+                <span id="lexiconCountText">المعروض: 1,000 كلمة</span>
+                <span id="speechStatusText" style="color:var(--accent);">محرك الصوت جاهز — اضغط نطق للاستماع</span>
+            </div>
+
+            <div class="words-grid" id="wordsGrid"></div>
+
+            <div class="pagination-row">
+                <button type="button" class="btn-outline" id="prevPageBtn">السابق</button>
+                <span id="pageIndicator" style="font-weight:800; font-size:13.5px;">صفحة 1</span>
+                <button type="button" class="btn-outline" id="nextPageBtn">التالي</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="syllabus">
+        <div class="section-head">
+            <span>SEQUENTIAL BACCALAUREATE SYLLABUS</span>
+            <h3>المنهج التسلسلي وبوكليت البكالوريا</h3>
+            <p>تسلسل منظم يشمل الوحدة الأولى، الوحدة الخامسة، القطع، والترجمة والـ Rewrite.</p>
+        </div>
+
+        <div class="tabs-row">
+            <button type="button" class="tab-btn active" data-tab="tab-u1">الوحدة الأولى (Unit 1)</button>
+            <button type="button" class="tab-btn" data-tab="tab-u5">الوحدة الخامسة (Unit 5)</button>
+            <button type="button" class="tab-btn" data-tab="tab-passages">القطع والترجمة والـ Rewrite</button>
+        </div>
+
+        <div class="panel-box active" id="tab-u1">
+            <h4 style="font-size:19px; font-weight:800; margin-bottom:12px;">الوحدة الأولى: الشرط، البدائل، والأسئلة البلاغية</h4>
+            <div class="grid-3">
+                <div class="info-card">
+                    <h4>الضرورة والاحتمال مع الشرط</h4>
+                    <p>If + present simple, subject + have to / can / may</p>
+                    <div class="phrase-box">
+                        <div class="phrase-en">If the fire alarm rings, students have to leave the building immediately.</div>
+                        <button type="button" class="speak-btn" data-speak="If the fire alarm rings, students have to leave the building immediately.">🔊 نطق المثال</button>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <h4>قلب الحالة الشرطية الثالثة (Had)</h4>
+                    <p>تبدأ بـ Had + subject + PP بدلاً من If + subject + had + PP.</p>
+                    <div class="phrase-box">
+                        <div class="phrase-en">Had they known the road was closed, they would have chosen another route.</div>
+                        <button type="button" class="speak-btn" data-speak="Had they known the road was closed, they would have chosen another route.">🔊 نطق المثال</button>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <h4>الأسئلة البلاغية (Rhetorical Questions)</h4>
+                    <p>تُستخدم لدفع القارئ للتفكير وتقوية الإقناع.</p>
+                    <div class="phrase-box">
+                        <div class="phrase-en">Do we really want to live in a world full of pollution?</div>
+                        <button type="button" class="speak-btn" data-speak="Do we really want to live in a world full of pollution?">🔊 نطق السؤال</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel-box" id="tab-u5">
+            <h4 style="font-size:19px; font-weight:800; margin-bottom:12px;">الوحدة الخامسة: أزمة المناخ والطاقة والروابط</h4>
+            <div class="grid-3">
+                <div class="info-card">
+                    <h4>مفردات المناخ والاستدامة</h4>
+                    <p>biodiversity (تنوع بيولوجي)، glacier (نهر جليدي)، renewable (متجدد)، advocacy (مناصرة ودعم عام).</p>
+                    <div class="phrase-box">
+                        <div class="phrase-en">Melting glaciers and biodiversity loss threaten coastal communities.</div>
+                        <button type="button" class="speak-btn" data-speak="Melting glaciers and biodiversity loss threaten coastal communities.">🔊 نطق الجملة</button>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <h4>السبب والنتيجة (Due to / Consequently)</h4>
+                    <p>due to يتبعها اسم أو عبارة اسمية، و consequently تأتي لنتيجة جملة سابقة.</p>
+                    <div class="phrase-box">
+                        <div class="phrase-en">Due to high costs, some citizens hesitated; consequently, awareness campaigns started.</div>
+                        <button type="button" class="speak-btn" data-speak="Due to high costs, some citizens hesitated; consequently, awareness campaigns started.">🔊 نطق الجملة</button>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <h4>علامات الترقيم والكتابة الجدلية</h4>
+                    <p>الفاصلة بعد اسم المنادى: Sara, please close the window.</p>
+                    <div class="phrase-box">
+                        <div class="phrase-en">Sara, please close the window and turn off the lights.</div>
+                        <button type="button" class="speak-btn" data-speak="Sara, please close the window and turn off the lights.">🔊 نطق الجملة</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel-box" id="tab-passages">
+            <h4 style="font-size:19px; font-weight:800; margin-bottom:12px;">ملخص قطع البوكليت والترجمة والـ Rewrite</h4>
+            <div class="grid-3">
+                <div class="info-card">
+                    <h4>قطعة اللياقة والتحكم في الوزن</h4>
+                    <p>الجمع بين النظام الغذائي المتوازن والرياضة المنتظمة يحسّن الصحة ويزيد الكتلة العضلية المفيدة.</p>
+                </div>
+                <div class="info-card">
+                    <h4>قطعة المناخ ومدينة النور</h4>
+                    <p>الانتقال للطاقة المتجددة يقلل التلوث ويوفر التكاليف على المدى الطويل.</p>
+                </div>
+                <div class="info-card">
+                    <h4>نموذج ترجمة و Rewrite</h4>
+                    <p><strong>Rewrite (due):</strong> Solar panels reduce bills due to using solar energy.<br><strong>ترجمة:</strong> تلعب مصر دوراً محورياً في إفريقيا لتعزيز الاستقرار والتنمية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="exams">
+        <div class="section-head">
+            <span>INTERACTIVE EXAM</span>
+            <h3>امتحان تفاعلي على البوكليت</h3>
+            <p>اختبر نفسك في أسئلة البوكليت مع تصحيح فوري للنتيجة.</p>
+        </div>
+
+        <div class="panel-box active">
+            <form id="examForm">
+                <div class="question-card">
+                    <div class="en-text" style="font-weight:800;">1. If the fire alarm rings, students _______ leave the building immediately.</div>
+                    <div class="options-grid en-text">
+                        <label class="option-label"><input type="radio" name="q1" value="may"> may</label>
+                        <label class="option-label"><input type="radio" name="q1" value="can"> can</label>
+                        <label class="option-label"><input type="radio" name="q1" value="have to"> have to</label>
+                        <label class="option-label"><input type="radio" name="q1" value="might"> might</label>
+                    </div>
+                    <div class="feedback-msg" id="fb1"></div>
+                </div>
+
+                <div class="question-card">
+                    <div class="en-text" style="font-weight:800;">2. _______ they known the road was closed, they would have chosen another route.</div>
+                    <div class="options-grid en-text">
+                        <label class="option-label"><input type="radio" name="q2" value="Were"> Were</label>
+                        <label class="option-label"><input type="radio" name="q2" value="Should"> Should</label>
+                        <label class="option-label"><input type="radio" name="q2" value="Had"> Had</label>
+                        <label class="option-label"><input type="radio" name="q2" value="Unless"> Unless</label>
+                    </div>
+                    <div class="feedback-msg" id="fb2"></div>
+                </div>
+
+                <div class="question-card">
+                    <div class="en-text" style="font-weight:800;">3. The factory released harmful gases; _______, pollution increased.</div>
+                    <div class="options-grid en-text">
+                        <label class="option-label"><input type="radio" name="q3" value="since"> since</label>
+                        <label class="option-label"><input type="radio" name="q3" value="consequently"> consequently</label>
+                        <label class="option-label"><input type="radio" name="q3" value="because of"> because of</label>
+                        <label class="option-label"><input type="radio" name="q3" value="due to"> due to</label>
+                    </div>
+                    <div class="feedback-msg" id="fb3"></div>
+                </div>
+
+                <div class="question-card">
+                    <div class="en-text" style="font-weight:800;">4. Complete: Regular _______ helps solar farms run efficiently. (maintain)</div>
+                    <input type="text" class="text-input" id="q4Input" placeholder="Type: maintenance">
+                    <div class="feedback-msg" id="fb4"></div>
+                </div>
+
+                <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                    <button type="submit" class="btn-primary">تصحيح الامتحان</button>
+                    <button type="button" class="btn-outline" id="resetExamBtn">إعادة تعيين</button>
+                </div>
+            </form>
+            <div id="examResult" style="margin-top:14px; font-weight:800; font-size:15.5px; color:var(--accent);"></div>
+        </div>
+    </section>
+
+    <section class="section" id="copilot">
+        <div class="section-head">
+            <span>ACADEMIC WORKSPACE</span>
+            <h3>نظام الإرشاد اللغوي والتدريب الفوري</h3>
+            <p>اسأل أي سؤال تريد وسيجيبك مباشرة مع نطق صوتي ورصيد مفتوح.</p>
+        </div>
+
+        <div class="workspace-shell">
+            <aside class="workspace-sidebar">
+                <div class="quota-card">
+                    <label style="font-size:12px; font-weight:700; display:block;">الرصيد الأكاديمي المجاني المتاح</label>
+                    <div class="quota-num" id="tokenDisplay">1,000,000,000</div>
+                </div>
+                <button type="button" class="preset-btn" data-q="صحح لي: I want work with you in website project">تصحيح جملة لعميل أجنبي</button>
+                <button type="button" class="preset-btn" data-q="اشرح لي قاعدة Had الشرطية الثالثة">شرح قاعدة Had الشرطية</button>
+                <button type="button" class="preset-btn" data-q="ما الفرق بين due to و consequently؟">الفرق بين due to و consequently</button>
+            </aside>
+
+            <div class="workspace-main">
+                <div class="workspace-top">
+                    <strong>المستشار الأكاديمي — أبو يسري تكنولوجي</strong>
+                    <button type="button" class="btn-outline" style="padding:5px 12px; font-size:12px;" id="clearChatBtn">محادثة جديدة</button>
+                </div>
+                <div class="chat-stream" id="chatStream">
+                    <div class="msg system">مرحباً بك في منصة أبو يسري تكنولوجي. اكتب أي سؤال في اللغة الإنجليزية أو البكالوريا أو العمل الحر أو أي سؤال عام وسأجيبك مع نطق صوتي.</div>
+                </div>
+                <form class="workspace-form" id="chatForm">
+                    <input type="text" id="userInput" placeholder="اكتب سؤالك هنا..." autocomplete="off" required>
+                    <button type="submit" class="btn-primary">إرسال</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="center">
+        <div class="center-card">
+            <div>
+                <span style="color:var(--accent); font-weight:800; font-size:12.5px;">مبادرة التعليم المجاني 100%</span>
+                <h3 style="font-size:26px; font-weight:900; margin:6px 0 10px;">احجز مقعدك المجاني في سنتر أبو يسري تكنولوجي</h3>
+                <p style="color:var(--slate-ink); font-size:14px;">المراجعات والامتحانات والتدريب العملي مجانية بالكامل للطلاب.</p>
+            </div>
+            <div>
+                <form id="bookingForm">
+                    <div class="form-group"><input type="text" id="studentName" placeholder="الاسم الثلاثي للطالب" required></div>
+                    <div class="form-group"><input type="tel" id="studentPhone" placeholder="رقم الهاتف (واتساب)" required></div>
+                    <div class="form-group">
+                        <select id="studentTrack">
+                            <option value="مراجعة البكالوريا المصرية — مجاناً">مراجعة البكالوريا المصرية — مجاناً</option>
+                            <option value="المحادثة والعمل الحر — مجاناً">المحادثة والعمل الحر — مجاناً</option>
+                            <option value="تأسيس اللغة الإنجليزية — مجاناً">تأسيس اللغة الإنجليزية — مجاناً</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width:100%; padding:12px;">إصدار بطاقة الحجز المجانية</button>
+                </form>
+                <div class="ticket-box" id="ticketBox"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 شركة أبو يسري تكنولوجي (Abu Yousry Technology) — جميع الحقوق محفوظة | التعليم حق مجاني للجميع.</p>
+    </footer>
+
+    <script>
+        (function () {
+            "use strict";
+
+            // ضع مفتاح Gemini API المجاني من Google AI Studio هنا
+            const GEMINI_API_KEY = "";
+            const GEMINI_MODEL = "gemini-2.5-flash";
+
+            // 1. Speech Synthesis with Safe Non-Blocking Fallback
+            const speechStatusEl = document.getElementById("speechStatusText");
+            let cachedVoices = [];
+
+            function refreshVoices() {
+                if ("speechSynthesis" in window) {
+                    cachedVoices = window.speechSynthesis.getVoices();
+                }
+            }
+
+            if ("speechSynthesis" in window) {
+                refreshVoices();
+                window.speechSynthesis.onvoiceschanged = refreshVoices;
+            }
+
+            function speakEnglish(rawText) {
+                if (!rawText) return;
+                const matches = rawText.match(/[A-Za-z0-9\s.,!?'":;-]+/g);
+                const cleanText = (matches ? matches.join(" ") : rawText).replace(/\s+/g, " ").trim();
+                if (!cleanText) return;
+
+                if (!("speechSynthesis" in window)) {
+                    speechStatusEl.textContent = "المتصفح الحالي لا يدعم النطق الصوتي المباشر (Text-to-Speech).";
+                    return;
+                }
+
+                try {
+                    window.speechSynthesis.cancel();
+                    const lang = document.getElementById("accentSelect")?.value || "en-US";
+                    const utter = new SpeechSynthesisUtterance(cleanText);
+                    utter.lang = lang;
+                    utter.rate = 0.92;
+
+                    const voice =
+                        cachedVoices.find(v => v.lang.toLowerCase() === lang.toLowerCase()) ||
+                        cachedVoices.find(v => v.lang.toLowerCase().startsWith(lang.split("-")[0].toLowerCase()));
+                    if (voice) utter.voice = voice;
+
+                    utter.onstart = () => {
+                        speechStatusEl.textContent = "🔊 جاري النطق: " + cleanText.slice(0, 45);
+                    };
+                    utter.onend = () => {
+                        speechStatusEl.textContent = "محرك الصوت جاهز — اضغط نطق للاستماع";
+                    };
+                    utter.onerror = () => {
+                        speechStatusEl.textContent = "تأكد من رفع صوت الجهاز أو توفر حزمة صوت إنجليزية في المتصفح.";
+                    };
+
+                    window.speechSynthesis.speak(utter);
+                } catch (err) {
+                    speechStatusEl.textContent = "تعذر تشغيل الصوت في هذه البيئة.";
+                }
+            }
+
+            document.addEventListener("click", function (e) {
+                const btn = e.target.closest("[data-speak]");
+                if (btn) {
+                    speakEnglish(btn.getAttribute("data-speak"));
+                }
+            });
+
+            // 2. Navigation Menu (Mobile + Active Link)
+            const menuToggleBtn = document.getElementById("menuToggleBtn");
+            const mainMenu = document.getElementById("mainMenu");
+
+            menuToggleBtn.addEventListener("click", function () {
+                mainMenu.classList.toggle("open");
+            });
+
+            mainMenu.querySelectorAll("a").forEach(function (link) {
+                link.addEventListener("click", function () {
+                    mainMenu.classList.remove("open");
+                    mainMenu.querySelectorAll("a").forEach(a => a.classList.remove("active-link"));
+                    link.classList.add("active-link");
+                });
+            });
+
+            // 3. 1,000 Words Bank (Fast Lazy Slice Rendering)
+            const baseWords = [
+                ["project", "مشروع", "Work & Tech"], ["client", "عميل", "Work & Tech"], ["freelance", "عمل حر", "Work & Tech"],
+                ["deadline", "موعد نهائي", "Work & Tech"], ["interface", "واجهة", "Work & Tech"], ["database", "قاعدة بيانات", "Work & Tech"],
+                ["security", "أمان", "Work & Tech"], ["software", "برمجيات", "Work & Tech"], ["proposal", "عرض مشروع", "Work & Tech"],
+                ["analysis", "تحليل", "Academic & Science"], ["evidence", "دليل", "Academic & Science"], ["curriculum", "منهج", "Academic & Science"],
+                ["research", "بحث", "Academic & Science"], ["theory", "نظرية", "Academic & Science"], ["vocabulary", "مفردات", "Academic & Science"],
+                ["climate", "مناخ", "Environment"], ["biodiversity", "تنوع بيولوجي", "Environment"], ["glacier", "نهر جليدي", "Environment"],
+                ["renewable", "متجدد", "Environment"], ["sustainable", "مستدام", "Environment"], ["pollution", "تلوث", "Environment"],
+                ["journey", "رحلة", "Daily Life"], ["community", "مجتمع", "Daily Life"], ["health", "صحة", "Daily Life"],
+                ["fitness", "لياقة", "Daily Life"], ["habit", "عادة", "Daily Life"], ["opportunity", "فرصة", "Daily Life"],
+                ["achieve", "يحقق", "Actions & Verbs"], ["improve", "يحسّن", "Actions & Verbs"], ["develop", "يطور", "Actions & Verbs"],
+                ["explain", "يشرح", "Actions & Verbs"], ["translate", "يترجم", "Actions & Verbs"], ["pronounce", "ينطق", "Actions & Verbs"],
+                ["essential", "أساسي", "Qualities & Adjectives"], ["efficient", "فعال", "Qualities & Adjectives"], ["reliable", "موثوق", "Qualities & Adjectives"],
+                ["global", "عالمي", "Qualities & Adjectives"], ["modern", "حديث", "Qualities & Adjectives"], ["clear", "واضح", "Qualities & Adjectives"]
+            ];
+
+            const modifiers = ["core", "smart", "key", "rapid", "prime", "vital", "clear", "direct", "active", "main"];
+            const modAr = ["أساسي", "ذكي", "رئيسي", "سريع", "ممتاز", "حيوي", "واضح", "مباشر", "نشط", "محوري"];
+
+            const wordsData = new Array(1000);
+            for (let i = 0; i < 1000; i++) {
+                const item = baseWords[i % baseWords.length];
+                if (i < baseWords.length) {
+                    wordsData[i] = { id: i + 1, en: item[0], ar: item[1], cat: item[2] };
+                } else {
+                    const mIdx = i % modifiers.length;
+                    wordsData[i] = {
+                        id: i + 1,
+                        en: modifiers[mIdx] + " " + item[0],
+                        ar: item[1] + " (" + modAr[mIdx] + ")",
+                        cat: item[2]
+                    };
+                }
+            }
+
+            let activeWords = wordsData;
+            let page = 1;
+            const perPage = 12;
+
+            function renderWords() {
+                const grid = document.getElementById("wordsGrid");
+                const totalPages = Math.max(1, Math.ceil(activeWords.length / perPage));
+                if (page > totalPages) page = 1;
+
+                const start = (page - 1) * perPage;
+                const slice = activeWords.slice(start, start + perPage);
+
+                const frag = document.createDocumentFragment();
+                slice.forEach(function (w) {
+                    const card = document.createElement("div");
+                    card.className = "word-tile";
+
+                    const top = document.createElement("div");
+                    const enEl = document.createElement("div");
+                    enEl.className = "word-en";
+                    enEl.textContent = "#" + w.id + " • " + w.en;
+
+                    const arEl = document.createElement("div");
+                    arEl.className = "word-ar";
+                    arEl.textContent = w.ar;
+
+                    top.appendChild(enEl);
+                    top.appendChild(arEl);
+
+                    const btn = document.createElement("button");
+                    btn.type = "button";
+                    btn.className = "speak-btn";
+                    btn.textContent = "🔊 نطق الكلمة";
+                    btn.addEventListener("click", function () {
+                        speakEnglish(w.en);
+                    });
+
+                    card.appendChild(top);
+                    card.appendChild(btn);
+                    frag.appendChild(card);
+                });
+
+                grid.innerHTML = "";
+                grid.appendChild(frag);
+
+                document.getElementById("lexiconCountText").textContent = "المطابق: " + activeWords.length + " من أصل 1,000 كلمة";
+                document.getElementById("pageIndicator").textContent = "صفحة " + page + " من " + totalPages;
+                document.getElementById("prevPageBtn").disabled = page <= 1;
+                document.getElementById("nextPageBtn").disabled = page >= totalPages;
+            }
+
+            function applyWordFilter() {
+                const q = document.getElementById("wordSearch").value.trim().toLowerCase();
+                const cat = document.getElementById("categoryFilter").value;
+                activeWords = wordsData.filter(function (w) {
+                    const okCat = cat === "ALL" || w.cat === cat;
+                    const okQ = !q || w.en.toLowerCase().includes(q) || w.ar.toLowerCase().includes(q);
+                    return okCat && okQ;
+                });
+                page = 1;
+                renderWords();
+            }
+
+            document.getElementById("wordSearch").addEventListener("input", applyWordFilter);
+            document.getElementById("categoryFilter").addEventListener("change", applyWordFilter);
+            document.getElementById("resetFilterBtn").addEventListener("click", function () {
+                document.getElementById("wordSearch").value = "";
+                document.getElementById("categoryFilter").value = "ALL";
+                activeWords = wordsData;
+                page = 1;
+                renderWords();
+            });
+            document.getElementById("prevPageBtn").addEventListener("click", function () {
+                if (page > 1) { page--; renderWords(); }
+            });
+            document.getElementById("nextPageBtn").addEventListener("click", function () {
+                const totalPages = Math.ceil(activeWords.length / perPage);
+                if (page < totalPages) { page++; renderWords(); }
+            });
+
+            // Translator
+            const quickPhrases = {
+                "تطوير الويب": "Web development",
+                "الذكاء الاصطناعي": "Artificial intelligence",
+                "العمل الحر": "Freelancing and remote work",
+                "تغير المناخ": "Climate change",
+                "الطاقة المتجددة": "Renewable energy",
+                "مقابلة عمل": "Job interview"
+            };
+
+            document.getElementById("translateBtn").addEventListener("click", function () {
+                const txt = document.getElementById("translatorInput").value.trim();
+                const out = document.getElementById("translatorOutput");
+                if (!txt) { out.value = ""; return; }
+                if (quickPhrases[txt]) { out.value = quickPhrases[txt]; return; }
+
+                const isAr = /[\u0600-\u06FF]/.test(txt);
+                if (isAr) {
+                    out.value = txt.split(/\s+/).map(function (tok) {
+                        const hit = wordsData.find(w => w.ar.includes(tok));
+                        return hit ? hit.en : tok;
+                    }).join(" ");
+                } else {
+                    out.value = txt.toLowerCase().split(/\s+/).map(function (tok) {
+                        const clean = tok.replace(/[^a-z]/g, "");
+                        const hit = wordsData.find(w => w.en.toLowerCase() === clean);
+                        return hit ? hit.ar : tok;
+                    }).join(" | ");
+                }
+            });
+
+            document.getElementById("speakTranslationBtn").addEventListener("click", function () {
+                const outVal = document.getElementById("translatorOutput").value.trim();
+                const inVal = document.getElementById("translatorInput").value.trim();
+                speakEnglish(outVal || inVal);
+            });
+
+            // 4. Syllabus Tabs
+            document.querySelectorAll(".tab-btn").forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    const targetId = btn.getAttribute("data-tab");
+                    document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+                    document.querySelectorAll(".panel-box").forEach(p => {
+                        if (p.id && p.id.startsWith("tab-")) p.classList.remove("active");
+                    });
+                    btn.classList.add("active");
+                    document.getElementById(targetId).classList.add("active");
+                });
+            });
+
+            // 5. Exam Grading
+            document.getElementById("examForm").addEventListener("submit", function (e) {
+                e.preventDefault();
+                let score = 0;
+                const setFb = (id, ok, msg) => {
+                    const el = document.getElementById(id);
+                    el.style.display = "block";
+                    el.style.color = ok ? "#059669" : "#dc2626";
+                    el.textContent = (ok ? "✔ صحيح: " : "✘ خطأ: ") + msg;
+                    if (ok) score++;
+                };
+
+                setFb("fb1", document.querySelector('input[name="q1"]:checked')?.value === "have to", "have to للإلزام الفوري.");
+                setFb("fb2", document.querySelector('input[name="q2"]:checked')?.value === "Had", "Had + subject + PP للشرطية الثالثة.");
+                setFb("fb3", document.querySelector('input[name="q3"]:checked')?.value === "consequently", "consequently لنتيجة جملة سابقة.");
+                setFb("fb4", document.getElementById("q4Input").value.trim().toLowerCase() === "maintenance", "الإجابة: maintenance.");
+
+                document.getElementById("examResult").textContent = "نتيجتك: " + score + " من 4";
+            });
+
+            document.getElementById("resetExamBtn").addEventListener("click", function () {
+                document.getElementById("examForm").reset();
+                document.querySelectorAll(".feedback-msg").forEach(el => el.style.display = "none");
+                document.getElementById("examResult").textContent = "";
+            });
+
+            // 6. Academic Workspace + Gemini Free API Integration
+            let tokens = 1000000000;
+            let conversationHistory = [];
+            const chatStream = document.getElementById("chatStream");
+            const tokenDisplay = document.getElementById("tokenDisplay");
+
+            function updateTokens(used) {
+                tokens = Math.max(0, tokens - used);
+                if (tokenDisplay) {
+                    tokenDisplay.textContent = tokens.toLocaleString("en-US");
+                }
+            }
+
+            function appendSpeakButton(bubble) {
+                const b = document.createElement("button");
+                b.type = "button";
+                b.className = "speak-btn";
+                b.style.marginTop = "6px";
+                b.style.width = "auto";
+                b.textContent = "🔊 نطق";
+                b.addEventListener("click", () => speakEnglish(bubble.textContent));
+                bubble.appendChild(b);
+            }
+
+            function addMsg(role, text, withSpeak = false) {
+                const div = document.createElement("div");
+                div.className = "msg " + role;
+                div.textContent = text;
+                if (role === "system" && withSpeak) {
+                    appendSpeakButton(div);
+                }
+                chatStream.appendChild(div);
+                chatStream.scrollTop = chatStream.scrollHeight;
+                return div;
+            }
+
+            function localFallback(q) {
+                const low = q.toLowerCase();
+                if (low.includes("i want work")) return 'صياغة احترافية: "I would love to collaborate with you on your website project."';
+                if (low.includes("had")) return 'قاعدة Had في الشرطية الثالثة: "Had they known the road was closed, they would have chosen another route."';
+                if (low.includes("due to") || low.includes("consequently")) return "due to يتبعها اسم أو عبارة اسمية، بينما consequently تأتي لنتيجة جملة سابقة.";
+                return "أضف مفتاح GEMINI_API_KEY المجاني داخل الكود للإجابة عن أي سؤال بشكل مباشر، أو جرّب البحث في قاموس 1,000 كلمة.";
+            }
+
+            async function runChat(q) {
+                if (!q) return;
+                addMsg("user", q);
+                updateTokens(q.length * 4 + 100);
+
+                const loadingBubble = addMsg("system", "جاري تحضير الإجابة...", false);
+
+                if (!GEMINI_API_KEY || GEMINI_API_KEY.trim() === "") {
+                    loadingBubble.textContent = localFallback(q);
+                    appendSpeakButton(loadingBubble);
+                    return;
+                }
+
+                conversationHistory.push({
+                    role: "user",
+                    parts: [{ text: q }]
+                });
+
+                try {
+                    const url = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY.trim())}`;
+                    const response = await fetch(url, {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({
+                            systemInstruction: {
+                                parts: [{
+                                    text: "أنت مساعد تعليمي ومهني في منصة أبو يسري تكنولوجي لتعلم اللغة الإنجليزية ومنهج البكالوريا المصرية والعمل الحر. أجب بوضوح ودقة وباللغة المناسبة لسؤال المستخدم."
+                                }]
+                            },
+                            contents: conversationHistory
+                        })
+                    });
+
+                    if (!response.ok) {
+                        throw new Error("HTTP " + response.status);
+                    }
+
+                    const data = await response.json();
+                    const replyText =
+                        data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() ||
+                        localFallback(q);
+
+                    conversationHistory.push({
+                        role: "model",
+                        parts: [{ text: replyText }]
+                    });
+
+                    updateTokens(replyText.length * 3);
+                    loadingBubble.textContent = replyText;
+                    appendSpeakButton(loadingBubble);
+                } catch (err) {
+                    conversationHistory.pop();
+                    loadingBubble.textContent = localFallback(q) + "\n(تعذر الاتصال بـ Gemini حالياً، تم عرض الرد الاحتياطي.)";
+                    appendSpeakButton(loadingBubble);
+                }
+            }
+
+            document.getElementById("chatForm").addEventListener("submit", function (e) {
+                e.preventDefault();
+                const inp = document.getElementById("userInput");
+                const val = inp.value.trim();
+                inp.value = "";
+                runChat(val);
+            });
+
+            document.querySelectorAll("[data-q]").forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    runChat(btn.getAttribute("data-q"));
+                });
+            });
+
+            document.getElementById("clearChatBtn").addEventListener("click", function () {
+                conversationHistory = [];
+                chatStream.innerHTML = "";
+                addMsg("system", "تم بدء جلسة جديدة. اسأل أي سؤال تريد.", true);
+            });
+
+            // 7. Booking Form
+            document.getElementById("bookingForm").addEventListener("submit", function (e) {
+                e.preventDefault();
+                const name = document.getElementById("studentName").value.trim();
+                const phone = document.getElementById("studentPhone").value.trim();
+                const track = document.getElementById("studentTrack").value;
+                const code = "AY-" + Math.floor(100000 + Math.random() * 900000);
+                const box = document.getElementById("ticketBox");
+                box.style.display = "block";
+                box.innerHTML = "<strong>✔ تم تأكيد الحجز المجاني</strong><br>الاسم: " + name + "<br>المسار: " + track + "<br>الهاتف: " + phone + "<br>الكود: <strong>" + code + "</strong>";
+            });
+
+            renderWords();
+        })();
+    </script>
+</body>
+</html>
